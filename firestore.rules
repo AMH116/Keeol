@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow read/write access to all application collections
+    
+    match /orders/{orderId} {
+      allow read, write: if true;
+    }
+
+    match /reservations/{resId} {
+      allow read, write: if true;
+    }
+
+    match /feedbacks/{fbId} {
+      allow read, write: if true;
+    }
+
+    match /ingredients/{ingId} {
+      allow read, write: if true;
+    }
+
+    match /users/{userId} {
+      allow read, write: if true;
+    }
+
+    match /settings/{settingsId} {
+      allow read, write: if true;
+    }
+  }
+}
