@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* ==========================================================================
+   KEE'OL KITCHEN ATMOSPHERIC NIGHT MODE THEME OVERRIDES (F-ADM-02)
+   ========================================================================== */
+
+/* Dark base variables for smooth fallback */
+.night {
+  color-scheme: dark;
+}
+
+/* Page Background & Global Text Override */
+.night,
+.night.bg-\[\#fbf9f1\],
+.night .bg-\[\#fbf9f1\] {
+  background-color: #0b1411 !important;
+  color: #ebdfc7 !important;
+}
+
+/* Translucent / Glass Background Overrides */
+.night .bg-\[\#fbf9f1\]\/10 { background-color: rgba(245, 194, 73, 0.08) !important; }
+.night .bg-\[\#fbf9f1\]\/30 { background-color: rgba(245, 194, 73, 0.12) !important; }
+.night .bg-\[\#fbf9f1\]\/40 { background-color: rgba(245, 194, 73, 0.16) !important; }
+.night .bg-\[\#fbf9f1\]\/50 { background-color: rgba(245, 194, 73, 0.22) !important; }
+.night .bg-\[\#fbf9f1\]\/70 { background-color: rgba(11, 20, 17, 0.75) !important; }
+.night .bg-\[\#fbf9f1\]\/90 { background-color: rgba(11, 20, 17, 0.95) !important; }
+
+/* Text Color Remappings (Dark Green to Light Gold/Cream) */
+.night .text-\[\#1e3f32\] {
+  color: #fdfaf2 !important; /* Brighter cream for headings/general text */
+}
+.night .text-\[\#1e3f32\]\/10 { color: rgba(253, 250, 242, 0.25) !important; }
+.night .text-\[\#1e3f32\]\/20 { color: rgba(253, 250, 242, 0.40) !important; }
+.night .text-\[\#1e3f32\]\/40 { color: rgba(253, 250, 242, 0.65) !important; }
+.night .text-\[\#1e3f32\]\/50 { color: rgba(253, 250, 242, 0.82) !important; }
+.night .text-\[\#1e3f32\]\/60 { color: rgba(253, 250, 242, 0.88) !important; } /* Descriptions */
+.night .text-\[\#1e3f32\]\/70 { color: rgba(253, 250, 242, 0.94) !important; } /* Descriptions */
+.night .text-\[\#1e3f32\]\/75 { color: rgba(253, 250, 242, 0.96) !important; } /* Descriptions */
+.night .text-\[\#1e3f32\]\/80 { color: rgba(253, 250, 242, 0.98) !important; }
+.night .text-\[\#1e3f32\]\/90 { color: #ffffff !important; }
+
+/* Custom light background remap for sections */
+.night .bg-\[\#f2ebd1\] {
+  background-color: #13261d !important; /* Rich deep-forest accent container */
+  color: #ebdfc7 !important;
+  border-color: rgba(245, 194, 73, 0.22) !important;
+}
+
+/* Custom green badge/promo mappings */
+.night .text-green-700 { color: #f5c249 !important; }
+.night .text-green-800 { color: #fef08a !important; }
+.night .bg-green-50 { background-color: rgba(245, 194, 73, 0.12) !important; }
+.night .bg-green-100 { background-color: rgba(245, 194, 73, 0.16) !important; }
+.night .border-green-200 { border-color: rgba(245, 194, 73, 0.3) !important; }
+
+/* Border Overrides (Fades borders and replaces them with deep-forest/gold outlines) */
+.night .border-\[\#1e3f32\] {
+  border-color: #f5c249 !important; /* Gold outlines add high-end branding style */
+}
+.night .border-\[\#1e3f32\]\/10 { border-color: rgba(245, 194, 73, 0.15) !important; }
+.night .border-\[\#1e3f32\]\/15 { border-color: rgba(245, 194, 73, 0.22) !important; }
+.night .border-\[\#1e3f32\]\/20 { border-color: rgba(245, 194, 73, 0.28) !important; }
+.night .border-\[\#1e3f32\]\/30 { border-color: rgba(245, 194, 73, 0.35) !important; }
+
+/* Solid Base Containers & Interactive Cards */
+.night .bg-white {
+  background-color: #11201a !important; /* Rich deep container color */
+  color: #ebdfc7 !important;
+  border-color: rgba(245, 194, 73, 0.18) !important;
+}
+.night .bg-white\/10 { background-color: rgba(255, 255, 255, 0.05) !important; }
+.night .bg-white\/80 { background-color: rgba(17, 32, 26, 0.8) !important; }
+.night .bg-white\/90 { background-color: rgba(17, 32, 26, 0.9) !important; }
+
+/* Base utility light colors remapped to darker equivalents */
+.night .bg-gray-50 { background-color: #0e1915 !important; }
+.night .bg-gray-100 { background-color: #14271f !important; }
+.night .bg-gray-200 { background-color: #193127 !important; }
+.night .bg-gray-50\/50 { background-color: rgba(14, 25, 21, 0.5) !important; }
+
+/* Neutral border color mappings */
+.night .border-gray-100 { border-color: #14261f !important; }
+.night .border-gray-200 { border-color: #1e362a !important; }
+.night .border-gray-300 { border-color: #274737 !important; }
+
+/* Readability text colors on dark backgrounds */
+.night .text-gray-900 { color: #ffffff !important; }
+.night .text-gray-800 { color: #fdfaf2 !important; }
+.night .text-gray-700 { color: #f5eedc !important; }
+.night .text-gray-600 { color: #e1dac9 !important; }
+.night .text-gray-500 { color: #cdc6b5 !important; }
+.night .text-gray-400 { color: #b2aba0 !important; }
+
+/* Custom Overrides for Primary Action Panels and Dark Green Sections */
+.night .bg-\[\#1e3f32\] {
+  background-color: #183126 !important; /* Vivid dark forest green buttons/panels */
+}
+.night .text-\[\#fbf9f1\] {
+  color: #ebdfc7 !important; /* Text overlay keeps light cream */
+}
+
+/* Glassmorphism navbar styling for Kee'ol evening atmosphere */
+.night nav {
+  background-color: rgba(11, 20, 17, 0.85) !important;
+  backdrop-filter: blur(12px) !important;
+  border-color: rgba(245, 194, 73, 0.15) !important;
+}
+
+/* Custom dropdown and text areas */
+.night input, 
+.night select, 
+.night textarea {
+  background-color: #11201a !important;
+  color: #ebdfc7 !important;
+  border-color: rgba(245, 194, 73, 0.2) !important;
+}
+.night input::placeholder, 
+.night textarea::placeholder {
+  color: #827e71 !important;
+}
+
+/* Map/Locations section evening mask for darker, blended layouts */
+.night iframe {
+  filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(90%);
+  opacity: 0.85;
+  transition: all 0.5s ease;
+}
+.night iframe:hover {
+  opacity: 1;
+}
+
+/* Recharts grid lines & tooltips visibility updates */
+.night .recharts-cartesian-grid-horizontal line,
+.night .recharts-cartesian-grid-vertical line {
+  stroke: rgba(235, 223, 199, 0.15) !important;
+}
+.night .recharts-text {
+  fill: #c4bdab !important;
+}
+
+
