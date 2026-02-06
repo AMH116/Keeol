@@ -1,0 +1,120 @@
+{
+  "entities": {
+    "Order": {
+      "title": "Order",
+      "description": "Customer order containing food items, pricing, and channel information.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "items": { "type": "array" },
+        "subtotal": { "type": "number" },
+        "discount": { "type": "number" },
+        "total": { "type": "number" },
+        "channel": { "type": "string" },
+        "tableNumber": { "type": "string" },
+        "deliveryAddress": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "customerName": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "timeElapsed": { "type": "number" },
+        "promoCodeUsed": { "type": "string" },
+        "paymentMethod": { "type": "string" }
+      },
+      "required": ["id", "items", "subtotal", "discount", "total", "channel", "customerPhone", "customerName", "status", "createdAt", "timeElapsed"]
+    },
+    "Reservation": {
+      "title": "Reservation",
+      "description": "Dining reservation requested by a customer.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "guests": { "type": "number" },
+        "date": { "type": "string" },
+        "time": { "type": "string" },
+        "message": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "email", "phone", "guests", "date", "time", "status", "createdAt"]
+    },
+    "Feedback": {
+      "title": "Feedback",
+      "description": "Customer feedback rating and comment.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "rating": { "type": "number" },
+        "foodRating": { "type": "number" },
+        "serviceRating": { "type": "number" },
+        "cleanlinessRating": { "type": "number" },
+        "comment": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "rating", "foodRating", "serviceRating", "cleanlinessRating", "comment", "createdAt"]
+    },
+    "IngredientStock": {
+      "title": "IngredientStock",
+      "description": "Raw ingredient stock profile with quantities, units, and safety thresholds.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "quantity": { "type": "number" },
+        "unit": { "type": "string" },
+        "safetyThreshold": { "type": "number" },
+        "costPerUnit": { "type": "number" }
+      },
+      "required": ["id", "name", "quantity", "unit", "safetyThreshold", "costPerUnit"]
+    },
+    "CeremonyRatesConfig": {
+      "title": "CeremonyRatesConfig",
+      "description": "Configuration rates and packages for hosting ceremonies and events.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "basePerGuest": { "type": "number" },
+        "stylePremiumCost": { "type": "number" },
+        "styleDeluxeCost": { "type": "number" },
+        "birthdayBase": { "type": "number" },
+        "graduationBase": { "type": "number" },
+        "anniversaryBase": { "type": "number" },
+        "otherBase": { "type": "number" },
+        "addonCakePrice": { "type": "number" },
+        "addonMusicPrice": { "type": "number" },
+        "addonPhotographerPrice": { "type": "number" },
+        "addonBalloonsPrice": { "type": "number" },
+        "addonChampagnePerGuest": { "type": "number" },
+        "customTypes": { "type": "array" },
+        "customAddons": { "type": "array" }
+      },
+      "required": ["id", "basePerGuest", "stylePremiumCost", "styleDeluxeCost"]
+    }
+  },
+  "firestore": {
+    "orders": {
+      "schema": "Order",
+      "description": "Collection of orders."
+    },
+    "reservations": {
+      "schema": "Reservation",
+      "description": "Collection of reservations."
+    },
+    "feedbacks": {
+      "schema": "Feedback",
+      "description": "Collection of feedbacks."
+    },
+    "ingredients": {
+      "schema": "IngredientStock",
+      "description": "Collection of ingredient stock levels."
+    },
+    "settings": {
+      "schema": "CeremonyRatesConfig",
+      "description": "App settings configuration documents."
+    }
+  }
+}
