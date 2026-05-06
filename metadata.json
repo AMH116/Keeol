@@ -1,0 +1,6 @@
+{
+  "name": "Kee'ol",
+  "description": "An elegant online reservation and interactive menu digital storefront for Kee'ol Restaurant with feedback tracking and chef metrics dashboards.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
